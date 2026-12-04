@@ -15,8 +15,8 @@ const SITE = {
   name: "Akib Ahmed",
   role: "QA & Test Automation, API & Web Security Testing",
   badge: "Open to work",            // set to "" to hide the green badge on the photo
-  photo: "photo.jpg",
-  bio: "CSE graduate (2026) from DIU. I automate browsers with Playwright, validate APIs with Postman, and test web apps for security flaws with OWASP ZAP. I build real projects and publish them on GitHub.",
+  photo: "Formal Portrait on White Background_compressed.png",
+  bio: "CSE graduate (2026) from DIU. I automate browsers with Playwright, validate APIs with Postman, and test web apps for security flaws with OWASP ZAP. Check projects on github or below👇",
 
   // Buttons in the hero. primary:true = the amber one. download:true = saves the file.
   // Set "url" to "" or delete the item to hide a button.
@@ -32,7 +32,7 @@ const SITE = {
     "validates REST APIs with Postman and Swagger/OpenAPI",
     "scans web apps with OWASP ZAP",
     "finds XSS and SQL injection issues",
-    "publishes real projects on GitHub"
+    "check proejct on github"
   ],
 
   // Shown in the swipeable stack AND as links in the Test report card.
@@ -79,12 +79,12 @@ const SITE = {
     url: ""                          // optional: paper link, adds a "Read paper" link
   },
 
-  learning: [
+  Knowledg_of: [
     { title: "Test Management", note: "Coursera" },
     { title: "Backend Engineering from First Principles", note: "self-study" },
     { title: "Problem solving", note: "regular DSA practice" }
   ],
-  learningNow: ["Apache JMeter", "Appium"],
+  learningNow: ["Apache JMeter", "Appium", "Jenkins"],
 
   education: [
     { degree: "B.Sc. in CSE", school: "DIU", year: "2026" },

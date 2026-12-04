@@ -173,7 +173,7 @@ $('#pintro').textContent=C.projectsIntro||'';
 set('stack',C.projects.map(p=>'<article class="sc"><h3>'+esc(p.name)+'</h3><ul>'+li(p.points.map(esc))+'</ul>'+A({url:p.url,label:p.linkLabel||'View on GitHub'})+'</article>').join(''));
 const P=C.publication;
 P?set('pub','<h2>Publication</h2><h3>'+esc(P.title)+'</h3><p class="mut">'+esc(P.venue)+(P.url?' '+A({url:P.url,label:'Read paper'}):'')+'</p><div class="tags">'+(P.tags||[]).map(t=>'<span>'+esc(t)+'</span>').join('')+'</div>'):$('#pub').remove();
-set('learn','<h2>Learning</h2><ul>'+li(C.learning.map(l=>'<b>'+esc(l.title)+'</b>, '+esc(l.note)))+'</ul>'+(C.learningNow&&C.learningNow.length?'<div class="now"><b><span class="dot" style="display:inline-block;margin-right:8px"></span>Right now</b><ul style="margin-top:6px">'+li(C.learningNow.map(esc))+'</ul></div>':''));
+set('learn','<h2>Knowledge of</h2><ul>'+li(C.Knowledg_of.map(l=>'<b>'+esc(l.title)+'</b>, '+esc(l.note)))+'</ul>'+(C.learningNow&&C.learningNow.length?'<div class="now"><b><span class="dot" style="display:inline-block;margin-right:8px"></span>Right now</b><ul style="margin-top:6px">'+li(C.learningNow.map(esc))+'</ul></div>':''));
 set('edu','<h2>Education</h2><ol>'+li(C.education.map(e=>'<b>'+esc(e.degree)+'</b><br><span class="mut small">'+esc(e.school)+', '+esc(e.year)+'</span>'))+'</ol>');
 $('#cta').textContent=C.contact.headline;
 set('links',C.contact.links.map(l=>A({url:l.url,label:'x'}).replace('>x<','><span>'+esc(l.label)+'</span>'+esc(l.value)+'<')).join(''));
