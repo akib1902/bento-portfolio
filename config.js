@@ -102,5 +102,5 @@ const SITE = {
     ]
   },
 
-  footerHint: "Drag any tile around. On a phone, press and hold a tile first.\n© 2026 Akib Ahmed. All rights reserved. • Protected by reCAPTCHA."
+  footerHint: "Drag any tile around. On a phone, press and hold a tile first."
 };
